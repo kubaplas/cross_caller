@@ -1,0 +1,5 @@
+[[contracts]]
+fqn = "depositer::Depositer"
+
+[[contracts]]
+fqn = "crosscaller::CrossCaller"
